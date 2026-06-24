@@ -1,0 +1,52 @@
+# Environment Variables
+.env
+.env.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# LangGraph / Cache
+.checkpoints/
+*.sqlite
+
+# Node.js
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python
+*.db
+*.sqlite3
+
+# Neo4j
+*.dump
+
+# Environment
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Build
+dist/
+build/
+
+# Mac / Windows
+Desktop.ini
